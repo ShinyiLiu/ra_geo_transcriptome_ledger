@@ -32,6 +32,17 @@
       "started_at": "2026-10-01T06:40:59.382037+00:00",
       "status": "completed",
       "warnings": []
+    },
+    {
+      "candidate_gse_count": 1,
+      "final_csv_rows": 108,
+      "finished_at": "2026-12-01T16:51:14.077588+00:00",
+      "queried_geo_ids": 5,
+      "rows_written_for_window": 1,
+      "since_days": 30,
+      "started_at": "2026-12-01T16:50:12.110754+00:00",
+      "status": "completed",
+      "warnings": []
     }
   ],
   "version": 1,
